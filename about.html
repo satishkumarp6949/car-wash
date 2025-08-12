@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us - Fantastic Car Wash</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <style>
+    body {
+      background: linear-gradient(135deg, #fdfbfb, #ebedee);
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .hero {
+      background: url('images/abts.jpg') center/cover no-repeat;
+      color: white;
+      border-radius: 30px;
+      text-align: center;
+      padding: 70px 0 40px 0;
+      margin-bottom: 30px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.17);
+    }
+    .about-section {
+      background: #fff;
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.09);
+      margin-bottom: 28px;
+    }
+  .trust-section {
+  background: linear-gradient(to bottom, #fff8f8, #ffffff);
+}
+
+.trust-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #d91b5c, #4b2d8f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.trust-number {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #000;
+  position: relative;
+}
+
+.trust-number::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: linear-gradient(90deg, #d91b5c, #4b2d8f);
+  margin: 6px auto 0;
+}
+
+.trust-label {
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.trust-desc {
+  font-size: 1rem;
+  color: #333;
+  max-width: 800px;
+  margin: auto;
+}
+
+    footer {
+      background: #333;
+      color: #fff;
+      padding: 18px 0;
+      text-align: center;
+      border-radius: 0 0 30px 30px;
+      margin-top: 45px;
+    }
+    @media (max-width: 450px) {
+      .hero {
+        padding: 35px 0 10px 0;
+        font-size: 1.05rem;
+      }
+      .about-section {
+        padding: 16px;
+      }
+      footer {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+ <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light" data-aos="fade-down">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Fantastic Car Wash</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#service">Service</a></li> 
+             <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- Hero Section -->
+<section class="hero" data-aos="zoom-in">
+  <div class="container">
+    <h1 class="display-4 fw-bold mb-2">About Us</h1>
+    <p class="lead mb-4">Your car’s shine is our passion — serving the community with world-class detailing for over a decade.</p>
+  </div>
+</section>
+
+<!-- About Story -->
+<section class="container about-section" data-aos="fade-up">
+  <h2 class="fw-bold mb-4">Our Story</h2>
+  <p>
+    Founded in 2010, Fantastic Car Wash started with a single goal: to provide expert, reliable, 
+    and friendly car cleaning services that our customers can trust. From humble beginnings, 
+    we’ve grown to become the area’s top-rated detailing service, thanks to our ongoing commitment 
+    to quality and innovation.
+  </p>
+  <p>
+    We believe every car deserves to shine — and every customer deserves the very best service.
+    Our trained professionals use the finest products and techniques for lasting results.
+  </p>
+</section>
+
+<!-- Mission & Values -->
+<section class="container about-section" data-aos="fade-up">
+  <h2 class="fw-bold mb-4">Our Mission & Values</h2>
+  <p>
+    Our mission is simple: deliver unmatched car care with integrity, excellence, and a personal touch.
+    We value sustainability, using eco-friendly cleaning solutions that are safe for your car and our planet.
+  </p>
+</section>
+
+<section class="trust-section py-5">
+  <div class="container text-center">
+    <h2 class="trust-title">Why Trust Us with Your Car?</h2>
+    <div class="row mt-4">
+      <div class="col-md-3 col-6">
+        <h3 class="trust-number">200+</h3>
+        <p class="trust-label">BRANCHES</p>
+      </div>
+      <div class="col-md-3 col-6">
+        <h3 class="trust-number">35 Lakhs+</h3>
+        <p class="trust-label">HAPPY CLIENTS</p>
+      </div>
+      <div class="col-md-3 col-6">
+        <h3 class="trust-number">2,000+</h3>
+        <p class="trust-label">STAFFS</p>
+      </div>
+      <div class="col-md-3 col-6">
+        <h3 class="trust-number">10+</h3>
+        <p class="trust-label">NCVRT CERTIFIED STAFF</p>
+      </div>
+    </div>
+    <p class="trust-desc mt-4">
+      With over a decade of expertise and 150+ branches, we’ve perfected the art of car care.<br>
+      Our certified technicians use cutting-edge technology to deliver consistent, exceptional results.
+    </p>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer>
+  Fantastic Car Wash &copy; 2025. All rights reserved.
+</footer>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({ duration: 1100, once: true });
+</script>
+</body>
+</html>

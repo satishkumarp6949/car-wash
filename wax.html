@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Premium Wax Service - Fantastic Car Wash</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <style>
+    body {
+      background: linear-gradient(135deg, #fff9e6, #ffe6b3);
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      color: #fff;
+      border-radius: 30px;
+      text-align: center;
+      padding: 70px 0 40px 0;
+      margin-bottom: 30px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+    }
+    .service-details {
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.09);
+      padding: 25px;
+      margin-bottom: 28px;
+    }
+    .price-card {
+      background: #fff3cd;
+      border-radius: 15px;
+      box-shadow: 0 4px 14px rgba(255, 193, 7, 0.2);
+      padding: 20px;
+      text-align: center;
+    }
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .feature-list li {
+      margin-bottom: 14px;
+      font-size: 1rem;
+      padding-left: 24px;
+      position: relative;
+    }
+    .feature-list li::before {
+      content: "✔";
+      color: #f0ad4e;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+    .book-btn {
+      font-size: 1.1rem;
+      padding: 12px 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px #ffe8a1;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      padding: 18px 0;
+      text-align: center;
+      border-radius: 0 0 30px 30px;
+      margin-top: 45px;
+      font-size: 1rem;
+    }
+    @media (max-width: 450px) {
+      .hero {
+        padding: 35px 0 10px 0;
+        font-size: 1.05rem;
+      }
+      .service-details,
+      .price-card {
+        padding: 16px;
+      }
+      .book-btn {
+        width: 100%;
+        font-size: 1rem;
+        padding: 8px 0;
+      }
+      footer {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+ <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light" data-aos="fade-down">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Fantastic Car Wash</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#service">Service</a></li> 
+             <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" data-aos="zoom-in">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-2">Premium Wax Service</h1>
+      <p class="lead mb-4">Protect and enhance your car's paint with our professional hand-applied wax treatment.</p>
+      <a href="#booking" class="btn btn-warning btn-lg book-btn shadow">Book Wax Service</a>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="container service-details mb-4" data-aos="fade-up">
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-3 mb-md-0">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80" 
+             alt="Car Premium Wax" class="img-fluid rounded shadow" />
+      </div>
+      <div class="col-md-6">
+        <h2 class="fw-semibold mb-3">What’s Included?</h2>
+        <ul class="feature-list">
+          <li>Hand-applied high-quality wax</li>
+          <li>Surface preparation & clay bar treatment</li>
+          <li>Paint protection against UV rays & weather</li>
+          <li>Enhanced paint gloss and depth</li>
+          <li>Water beading effect for months</li>
+          <li>Final wipe-down for showroom finish</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Card -->
+  <section class="container price-card mb-4" data-aos="fade-up">
+    <h3 class="fw-bold mb-2">Premium Wax Pricing</h3>
+    <p class="mb-2">Starting at <span class="h2 text-warning">$50</span></p>
+    <p class="mb-3 text-muted">Bundle with exterior & interior cleaning for maximum results.</p>
+    <a href="#booking" class="btn btn-warning book-btn mt-2">Book Now</a>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking" class="container mb-5" data-aos="fade-up">
+    <h2 class="text-center mb-4 fw-bold">Book Your Premium Wax Service</h2>
+    <form class="contact-form mx-auto" style="max-width: 500px;">
+      <div class="mb-3">
+        <label for="name" class="form-label">Your Name</label>
+        <input type="text" class="form-control" id="name" required />
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="email" required />
+      </div>
+      <div class="mb-3">
+        <label for="date" class="form-label">Preferred Date</label>
+        <input type="date" class="form-control" id="date" required />
+      </div>
+      <div class="mb-3">
+        <label for="time" class="form-label">Preferred Time</label>
+        <input type="time" class="form-control" id="time" required />
+      </div>
+      <button type="submit" class="btn btn-warning w-100">Submit Booking</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    Fantastic Car Wash – Premium Wax Service &copy; 2025. All rights reserved.
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1100, once: true });
+  </script>
+</body>
+</html>
